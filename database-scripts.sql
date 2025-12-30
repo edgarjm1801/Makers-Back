@@ -192,19 +192,3 @@ SELECT
 FROM information_schema.sequences
 WHERE sequence_name IN ('users_id_seq', 'loans_id_seq');
 
--- ========================================
--- NOTAS IMPORTANTES
--- ========================================
-
--- Las contraseñas BCrypt usadas en este script:
--- - admin123 → $2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
--- - password123 → $2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
-
--- Para generar nuevas contraseñas BCrypt:
--- 1. Usar un generador online: https://bcrypt-generator.com/
--- 2. O usar el endpoint /api/auth/register de la aplicación
-
--- Roles válidos en el enum:
--- - CLIENTE
--- - ADMINISTRADOR
-

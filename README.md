@@ -185,14 +185,6 @@ Ejecutar tests unitarios:
 mvn test
 ```
 
-Los tests incluyen:
-- ✅ Solicitud de préstamo exitosa
-- ✅ Usuario no encontrado
-- ✅ Aprobación de préstamo
-- ✅ Rechazo de préstamo con razón
-- ✅ Préstamo ya procesado
-- ✅ Préstamo no encontrado
-
 ## 📊 Modelo de Datos
 
 ### Usuario (users)
@@ -268,11 +260,4 @@ El proyecto incluye scripts SQL útiles en `database-scripts.sql`:
 - Cambiar roles
 - Consultas de diagnóstico
 
-## 👨‍💻 Autor
-
-Sistema desarrollado como prueba técnica para posición de Desarrollador Fullstack.
-
----
-
-**Fecha de desarrollo**: Diciembre 2025
 
